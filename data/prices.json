@@ -2528,6 +2528,13 @@
       "currency": "RUB",
       "status": "error",
       "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "checked_at": "2026-12-17T12:21:59Z",
+      "price": null,
+      "currency": "RUB",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden"
     }
   ],
   "ali-click-30f3a528ee": [
@@ -5532,6 +5539,15 @@
       "message": "aliexpress-browser",
       "title": "Пройдите проверку",
       "resolved_url": "https://aliexpress.ru//item/1005008733439764.html/_____tmd_____/punish?x5secdata=xfEOiAVqXzZ5xQN8Hz6sHaRphVTXwhPAYJWQpr5LTnF_BtlWAE9KNt_lcSYW2M3X2DeQC9MUNF8dlPnUcfueP5JYSIaCV1ycG9FsleeWJU3FbEfBAzet5IvMYV4spkRpHNC4xKnHMIQ4aA_mIf-bVtThR-yFGi50rPDPjppd3EpAb-1AYsl6RVx849XDBOV7KiS6BXEn26napo2gk5Rqep6f1XZedBzev2itTFijglHm-R6MWasFrkf2AnLvfSlid_wdMBQsJ1ZpYdKe9XIKzAwMY1E7wS5HTmBwQK43HiN84TwtzVs56bRXoL27a00ThTJI4AR2K3LxdZOh0tCKUJggSNt2is6Qm8D1SnCsJKJZLBcm1ARJcgdFyYVsxutQAy63YiFlE3fjPipQH2Sugpbi8rLabWstM01zVhIKNxeGSCkVYoA5THDx-GFLK9EiZpxx4UU9NoxnBmUiz8yFAj91SHd_Jcv5gI9L00xzDsYq2LzG0qFdUzZQhyJWqlEUJtTFlQtdUJfkKODqZ3npUWowpwroItSs_G9ajspCv_Lge-ujxFqW6BSUBEpH1Fl6ccr-4QcSYIqqwHQALWSaJlJPPm02c2ygNqOCA4lhQvchFd7TZDCKxRV4ERIdzfontpC7uyh9gDNuhDKSKYnZ4na_Kbm8lf2VnNlpuwYUNep7PWo8vAnYOCkOa3fGPZEM2dgh5yARgiG7_NzwxYVpN9nf3_4LJkMqKb9mhDykZKQpbVo8N-9ZNQoQT7VYdFjQkHrK_Trt8VfCgX7hcgZSvGfQ__bx__aliexpress.ru%2fitem%2f1005008733439764.html&x5step=1"
+    },
+    {
+      "checked_at": "2026-12-17T12:21:59Z",
+      "price": null,
+      "currency": "RUB",
+      "status": "error",
+      "message": "aliexpress-browser",
+      "title": "Пройдите проверку",
+      "resolved_url": "https://aliexpress.ru//item/1005008733439764.html/_____tmd_____/punish?x5secdata=xfzydOHKhy2I-bn7ObshPuLrXEvEqicO75aTMJDqf4ewXp3W03kXuSeSxZGokewlVnbaWpE-q-EBa6-bF2_hRDZ0o43C6gXC_iRjP2Ggjz3C5U1vIj0YM0hKBBs65GUUIMDBbIGLqqpAKEAQ12TVBWv9YCpWC4IyeGqLww-v8d-loM5ip2SZ2IoU12lS8W8SvkPhzVYM6ecvctzfqrsRFYFjnDiLuVE0T7U_nOO4GyVHZglhTyfj9Dh-7xR9f1-gb7NCNje9yfncQlmO0YBvU04bkc36WYFJCDYZ8Snr5zPMkuLL_GZvnfB4kfZxX_nlYDV-8hWEYLBX8w1Eaug6VGGeT46Fee9SjcxTaSi9ALlwKgGCPs2qMKqwdU638Q6StF3Tahf_ujLauRY4FlHfu1ViyplwXKm1x2gqzvFjy-8bAxxki4J1pu_OoVyD9d4ersPQ3qXsd_vOMZOQ7jnn-qSlhINlNOH47pi8fDHaN1DaC5kzJGnXA-nQOA1llKAR9xJAYtAuO-0cR-4xPcXbr4kynSwvw7DCo2NWeBVd7GmHy_QuuDZ7Up7rCqLuX3ruXcKae28oEj4Ttdi2EQvY39gHhrUYCTnFij55UeS5HYAMEskZQKLg2xFkrsijsQ0x1e9NS9wP4npDJ1uhy40QO-a4GqkRwm44lb9CE-LXChrgB8tEf0zIGjHpQc6eOfreA3tzJDI0NRinRNKotFae2jv1ZWxv5XOfW27I3C4aEXUVIRIWD8wQkorO4VFot0uLgQG78_9qp6_9HVPfgb4oeBug__bx__aliexpress.ru%2fitem%2f1005008733439764.html&x5step=1"
     }
   ],
   "ozon-ru-45f39888": [
@@ -7840,6 +7856,13 @@
     },
     {
       "checked_at": "2026-12-17T01:44:24Z",
+      "price": null,
+      "currency": "RUB",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "checked_at": "2026-12-17T12:21:59Z",
       "price": null,
       "currency": "RUB",
       "status": "error",
@@ -10761,6 +10784,15 @@
       "message": "aliexpress-browser",
       "title": "Пройдите проверку",
       "resolved_url": "https://aliexpress.ru//item/1005008733439764.html/_____tmd_____/punish?x5secdata=xfaarW9rzzLX8uHZ1wV3cFoPBbGY3B8T25kvMlQEuDI2rnhMVaTzMd_iJXXXyIdf_GPgy3Ks2ivTbs5qMs6vlTsGpIDk9sk4KGrceRKWlIOBz_FuMZiIzd0PHrTkdXYgifbbIV8P5KPk5TTAnbS74JSdhXGDW-r1NdDHPgrkaCzN5OOzC9ExkCMt7Pdf89yNzPHkd-mRLAq1Nr-sbKf9g1aNZyw67SnrMMOmv_aQmSr5KOs2juqav6Fs6r2Q8BQ0fhgGXBmWMbAn_83vZrTXL-JSMbWS_OSQwGENPcs9BHB_DS-CjmzjPhkyJnzZF39E1HOvHoyUGfqWIKbod-ile2YflbLS0J7lw5qBV9gGLBIHe4DUf_BWNoUFqtOmFw5OKYG9ircQ8qMNg5tvUIQQPhXgys151zXVfUTq66T4_QDyHnw_U8a_i22abjLQWM9pwbQAqVocfn5FEGRlSRwI9XzCHJr0KcPf2Ldl7mq7I38y8TcGaIucoCT4L0dRp4X0ej9kp_KzlIbUR4vOPhqOMzwZtLma0CeUO2vkEw_Sy8E5OhbBvpKVeD-eYc_Jt74f3yTmcSxy0MET82X0kEWXw0Dcp0ZuuRtqj9yuusIiTfx7MeS_G6Mxksri6TQ0GxDoLVbctUh3eE-Z47_03ZxAFUoxAkCmSIFu2pvODxdYNdXZ94KzBfFA-9I0G5fiex6ip9_M-7gM7i02cqIhsCInwQoS_qvI2GuhoZIzBytX6Fxu_-WAOHBntLSPtxvpJ1UlXGUMpBUu29b1K0Q7NVdp8h0g__bx__aliexpress.ru%2fitem%2f1005008733439764.html&x5step=1"
+    },
+    {
+      "checked_at": "2026-12-17T12:21:59Z",
+      "price": null,
+      "currency": "RUB",
+      "status": "error",
+      "message": "aliexpress-browser",
+      "title": "Пройдите проверку",
+      "resolved_url": "https://aliexpress.ru//item/1005008733439764.html/_____tmd_____/punish?x5secdata=xfhU18IJAErzEBGXr9lpg7-3BvuVnYlNwmaidklYL-ZNFBgvFRRzZA-6vokuxFUSlldHHTeJJqK-D2aRP8c3BNeSTq_CVZILQ5gEWyzJukapJ6Hv4nVcnNeaC5AB0N1zrdPlYHwv-_5Dflbml10Qs9GcjzB3TZaXjjqFOOfwYH7zEufMmrWdY3LNS7UgNYA_csCHcaWFhPDCnV2WgZs0VVyG8hSxTu9sr6XpJwLO4HpRfrlNq9mIdlCQqkQ979cpny7vaoer05j-DalHufPa1coCp1QWw7ipj6nrgQs4_yY9HNxGRilBkMnlF5OjnZatBIQI1EF6orMwiaJhO3sca_8wFAW9zaK9i1l5qlW_LVbZ0TayIPuxCP6Eg3-kRI-VcMZKKOLyrkKHw699ImseApZf4FAmSCgYSuYNA4o41SnTtF5575O42uNhukOrxbSY2sqkjCncXqmputE-Aivu9l4Ce2mPd8kdJal56-VB7W8UWVUBaC-H2XgWqXaIwsb20fUw2rACrdS1F4yEnjC02n5pIey_3NdotMhx3aBo_KIa8n4Ce66CcrYracxPtT9adO9YIeK-4DCbWVPA6TLRUe4bMM22XY2QRbW-FyFF30IaVQh4G_NSkWgkuoPRhceE8rup9ScxPlCkEXfhNecNlKidV1UWlY2dKeXHScOzJJr1t9e4_58iC8H6HzMaklqZ59QQu5Qxeg6LgJzG0PS1tIbqveTw9Dkcxdw9qZjAE-6jDgiCpg9vNEIURCFnxY5rRNiEBsGFsB-gX4NWg3zMo5hA__bx__aliexpress.ru%2fitem%2f1005008733439764.html&x5step=1"
     }
   ]
 }
