@@ -2549,6 +2549,13 @@
       "currency": "RUB",
       "status": "error",
       "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "checked_at": "2026-12-18T11:58:40Z",
+      "price": null,
+      "currency": "RUB",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden"
     }
   ],
   "ali-click-30f3a528ee": [
@@ -5581,6 +5588,16 @@
       "message": "aliexpress-browser",
       "title": "Пройдите проверку",
       "resolved_url": "https://aliexpress.ru//item/1005008733439764.html/_____tmd_____/punish?x5secdata=xfoF59NuVxxutyWB_u7Dm2KY0-uP_DmbfK35hyZBZfTfuOv75WLcq-714tikjtmPISeCAQFkmVvv4WSKM733WfZDyp0nrIraDz8gw1xkR_NsXNcH57YY9ZBBzHcafaGJa2sYkac-WBPl95sAXT-b8iQuArIflwHkzHesuuLslBIeuVRpJfscSjiLO9plmJLitUbCzGRZoWLAKEMyv9tep84P1iX5niBLciySP-94Ho_KaZ91rxhbWCWQ1FlHWZE6QlQg6AEAsBjgQfPQ9mhk7UuSGBTEhIv5l_bPlqo7PwbXbpHvv688a2yKGoH-aVIGpTclXbdL-1Y1NTLVBPNVP4mpqJkNcmWONra0YBfA0A1IY7GtPVtoJoBnmVahWmSzytecMrtmZAadlMRdjP9SD4iRYd0G3EiFRNRRmlc8yZdlmEekG2eH_60qcKhICbpTlvJ7sUFPy_ahTCaaEOvV_vyN55dy_tER1D3gmN5MFDk0dTsGmkVnl1GXt8U8gyZ87dr-RnHDT-Ap6elBJWdTSgLVAvSXdU6AHc13xnn6ISfIJDfmOQgi0tXsYDQ0bQ4fzmVPFX1heeddcCHL7G8BJX_SHShrfeBObqdyVNGiEsPiWTNLATqQg3H-6HMFElc6P-jHopbBC448nEYBlpHpp2ggMK_7IStYqciK0qAoTyepi91lhPc3BNpqM-cw8ameLDpDGqn9xz6tErcgGlkXN4-sYs7jheezPkW4eGGm6lD7WVCnyjp_uBQHtI983ey9_7auhzb1D1OHSv0rwSUDiOhA__bx__aliexpress.ru%2fitem%2f1005008733439764.html&x5step=1"
+    },
+    {
+      "checked_at": "2026-12-18T11:58:40Z",
+      "price": 289,
+      "currency": "RUB",
+      "status": "ok",
+      "message": "aliexpress-browser",
+      "title": "HOBIBEAR Весна - осень 2026 Новая кожа 4E Last для отдыха с широкими ногами и широкими головами, мужские босоножки | AliExpress",
+      "image_url": "https://st.aestatic.net/items-img-7/R/6/H/4/32c8b0b43df62f822cc7ef2d9e8a7ae6.jpg_960x960.jpg",
+      "resolved_url": "https://aliexpress.ru/item/1005008733439764.html?businessType=ProductDetail&sku_id=12000046440405533&spreadType=socialShare&srcSns=sns_More&utm_medium=sharing"
     }
   ],
   "ozon-ru-45f39888": [
@@ -7910,6 +7927,13 @@
     },
     {
       "checked_at": "2026-12-18T00:20:55Z",
+      "price": null,
+      "currency": "RUB",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "checked_at": "2026-12-18T11:58:40Z",
       "price": null,
       "currency": "RUB",
       "status": "error",
@@ -10858,6 +10882,16 @@
       "message": "aliexpress-browser",
       "title": "Пройдите проверку",
       "resolved_url": "https://aliexpress.ru//item/1005008733439764.html/_____tmd_____/punish?x5secdata=xfde0hZCO_BCBFcPLUqW5VUVz-bd9-fxPMX7DJzelBHQUxUvTaciv2_xmU-LCtUYA8Whj1dcnS5LgD1CQzo3HNrdfRSOSgw34QjstxhZDgnQsxNiPMBOnXZrviZBdwamh3uMFZ8SY9cYLwHWin8qrpCap_GJzWx_abD7qnql2NEOM1tr6uKSB8yzYhe-MKujQlriptLx27n6ct1pDi1RiAptO-BpIDUJONoC4LIpc20P3pX6Z3OMeJwCm3_PfifRbp-uCQ5d95bJxVg00HIucIFAhAfLj6OJxhekSpXsCD9a-cPpLZ1EZ4TB7t-sTOs1OrpD_Qxckm1Bqac24evHyXDSu_cri1dwHEl4KIXGy57go7VngMinV20Inn6XzIi-QJj8mugIIwV43N8CX9up130adm5iFvdByl6bBBGDMuMyBC1MPz_mvN0gwTbSmNWjQEvlIy11meQ8LtPQzQj_8ZIJoYcsR3dphhcfHrUpk7Yd4k-RLYXERk6SWYQCNzCC_KuN0XSWqJtyIKvlSCPC6LdkUTQjsI66q6SaMKltTurtFTpI6j_Gy3uITO2NbfGZgtM5LQjvZaupm-gA46scXYJ69zCrC03TPLGc2WEFn_NZGuCaHzuEKn04dBFW7Yt7nrQTPs3VmRNWVVXEE3Jj0LldffBjQvHf27SEB_dn_J4ipdPv4nwHerNnWwSru4sKBfcZklBrudD7k11bwhAOsEWpmZMIyw0nZQb0WXAfDssGuqLLbcGlSx2HaXb3FcT_zjZoKHtV8A9lzCXI_YVnG3Lg__bx__aliexpress.ru%2fitem%2f1005008733439764.html&x5step=1"
+    },
+    {
+      "checked_at": "2026-12-18T11:58:40Z",
+      "price": 1140,
+      "currency": "RUB",
+      "status": "ok",
+      "message": "aliexpress-browser",
+      "title": "HOBIBEAR Весна - осень 2026 Новая кожа 4E Last для отдыха с широкими ногами и широкими головами, мужские босоножки | AliExpress",
+      "image_url": "https://st.aestatic.net/items-img-7/R/6/H/4/32c8b0b43df62f822cc7ef2d9e8a7ae6.jpg_960x960.jpg",
+      "resolved_url": "https://aliexpress.ru/item/1005008733439764.html?businessType=ProductDetail&sku_id=12000046440405532"
     }
   ]
 }
