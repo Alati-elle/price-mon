@@ -2689,6 +2689,13 @@
       "currency": "RUB",
       "status": "error",
       "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "checked_at": "2026-12-25T01:11:14Z",
+      "price": null,
+      "currency": "RUB",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden"
     }
   ],
   "ali-click-30f3a528ee": [
@@ -5907,6 +5914,16 @@
       "title": "HOBIBEAR Весна - осень 2026 Новая кожа 4E Last для отдыха с широкими ногами и широкими головами, мужские босоножки | AliExpress",
       "image_url": "https://st.aestatic.net/items-img-7/R/6/H/4/32c8b0b43df62f822cc7ef2d9e8a7ae6.jpg_960x960.jpg",
       "resolved_url": "https://aliexpress.ru/item/1005008733439764.html?businessType=ProductDetail&sku_id=12000046440405533&spreadType=socialShare&srcSns=sns_More&utm_medium=sharing"
+    },
+    {
+      "checked_at": "2026-12-25T01:11:14Z",
+      "price": 2289,
+      "currency": "RUB",
+      "status": "ok",
+      "message": "aliexpress-browser",
+      "title": "HOBIBEAR Весна - осень 2026 Новая кожа 4E Last для отдыха с широкими ногами и широкими головами, мужские босоножки | AliExpress",
+      "image_url": "https://st.aestatic.net/items-img-7/R/6/H/4/32c8b0b43df62f822cc7ef2d9e8a7ae6.jpg_960x960.jpg",
+      "resolved_url": "https://aliexpress.ru/item/1005008733439764.html?businessType=ProductDetail&sku_id=12000046440405533&spreadType=socialShare&srcSns=sns_More&utm_medium=sharing"
     }
   ],
   "ozon-ru-45f39888": [
@@ -8376,6 +8393,13 @@
     },
     {
       "checked_at": "2026-12-24T21:44:29Z",
+      "price": null,
+      "currency": "RUB",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "checked_at": "2026-12-25T01:11:14Z",
       "price": null,
       "currency": "RUB",
       "status": "error",
@@ -11502,6 +11526,16 @@
     {
       "checked_at": "2026-12-24T21:44:29Z",
       "price": 152,
+      "currency": "RUB",
+      "status": "ok",
+      "message": "aliexpress-browser",
+      "title": "HOBIBEAR Весна - осень 2026 Новая кожа 4E Last для отдыха с широкими ногами и широкими головами, мужские босоножки | AliExpress",
+      "image_url": "https://st.aestatic.net/items-img-7/R/6/H/4/32c8b0b43df62f822cc7ef2d9e8a7ae6.jpg_960x960.jpg",
+      "resolved_url": "https://aliexpress.ru/item/1005008733439764.html?businessType=ProductDetail&sku_id=12000046440405532"
+    },
+    {
+      "checked_at": "2026-12-25T01:11:14Z",
+      "price": 2289,
       "currency": "RUB",
       "status": "ok",
       "message": "aliexpress-browser",
