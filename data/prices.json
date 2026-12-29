@@ -2773,6 +2773,13 @@
       "currency": "RUB",
       "status": "error",
       "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "checked_at": "2026-12-29T03:32:38Z",
+      "price": null,
+      "currency": "RUB",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden"
     }
   ],
   "ali-click-30f3a528ee": [
@@ -6103,6 +6110,16 @@
       "message": "aliexpress-browser",
       "title": "Пройдите проверку",
       "resolved_url": "https://aliexpress.ru//item/1005008733439764.html/_____tmd_____/punish?x5secdata=xfFTjJtPxcM2QxA8Qm0EbkHGJzS-3h1c8SjzcM0mnVAWW-GutAtnQWfrPcK-5_TaMD3LOG_q3YID0DN_ZT-QgqZzPvo2qnLbWUY2SFOV2o11WRl4FdzBvoJH1ZXUBLDyAW5xtqYyDGEljSxS8NnprbCG0Q2RQwk_ccBO5ftiwyBwVOHBYeI31whdGgMwqwSl-wH6oFISlfzbt-TACpSm8OiIp-5Av01GItoK8cusPHh5tqNxZhtAO_Uj3uWfXdRp2w1xl4y_IngVNmjdw6XWRiqFmcHbuM6yIWHnAdE1yopSxb0kt5NvCRKBtqS8-7TEGLTl0q6OFXbpEyqAyODHJQRaolXjeAXGf458Som7ix8KjOzeA5xGxdYxtr3JidKVEBcdoSHHaaQCrRZ2M-dGoHK8WZax1W8Kc0yukDK9lH_R1Bz1ngbPHkgFqWAQj2J-WAzfwH0l6go5303wCp9URBPuuO_yDbtDz4z9TPyjEfRQDTrTJ3FcVO6yzd1t-YwIXTsd4EFLH2G1891VmULTy-McSmc8hve2Z19Q4QuWGj-fyw7FjwlGn8ZpFajAGSk1gQmWPTWUf_rDDdFRMzKsNlkHqUdRbtyR1mYnHc9LccGBavwQu6Ln8tIiM7ybLFdmdn5rDe_XZAlEwG9njMAPKQW06ceMWsooJrZ1FU7mQBZ07BmaBn1ZQQHw4dfTHJtHi656OStjHeEYtOHgkApPIkPnWvxlxpFwkJ386BPpTMxsmJUc5vBROcEapoWb35PcxeSuvHGj01wae3RIaF8a4qDw__bx__aliexpress.ru%2fitem%2f1005008733439764.html&x5step=1"
+    },
+    {
+      "checked_at": "2026-12-29T03:32:38Z",
+      "price": 973,
+      "currency": "RUB",
+      "status": "ok",
+      "message": "aliexpress-browser",
+      "title": "HOBIBEAR Весна - осень 2026 Новая кожа 4E Last для отдыха с широкими ногами и широкими головами, мужские босоножки | AliExpress",
+      "image_url": "https://st.aestatic.net/items-img-7/R/6/H/4/32c8b0b43df62f822cc7ef2d9e8a7ae6.jpg_960x960.jpg",
+      "resolved_url": "https://aliexpress.ru/item/1005008733439764.html?businessType=ProductDetail&sku_id=12000046440405533&spreadType=socialShare&srcSns=sns_More&utm_medium=sharing"
     }
   ],
   "ozon-ru-45f39888": [
@@ -8656,6 +8673,13 @@
     },
     {
       "checked_at": "2026-12-29T00:49:37Z",
+      "price": null,
+      "currency": "RUB",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "checked_at": "2026-12-29T03:32:38Z",
       "price": null,
       "currency": "RUB",
       "status": "error",
@@ -11900,6 +11924,15 @@
       "message": "aliexpress-browser",
       "title": "Пройдите проверку",
       "resolved_url": "https://aliexpress.ru//item/1005008733439764.html/_____tmd_____/punish?x5secdata=xf-aBQ9rjFQgogmhBalpXD_T1pDDU0kiPzJCfEtcY4Z9_wYsCy7ee0CP_6R-g9uWOST3XWnJm-y3tDzvda_53nuWZnuPfVoEs-oTZuUHC8eZnexUqiEnatx0NBD30mJhcc1Tk-dfo2kBBE91uOJh75sN4XFNnkrCnPW3rCk8IGAbrW5mnf_31YLMi1N5OHZ16ujbhg7y0Ti_k9k4qDAzU02d9NO1J_4zNxyE9e7z31gW46HkGQ12pEF5zZ3ktPRF26HwGUnO408lYd8bfrBhKT8YtIXSiA90x_dfn7BhbABaSgg9JoCOagKTxkDn7wavKUHcU4lhZ-zo7XXFLaEKapMiOn6ML6dE0ffQp4U7e0PEWV-A_wzKdbUsgGmcn_9SNzABEazfjxfRldbM7PZDGmz_GD-ffpxzAMRQX7UnJNlqMYHEodeiZzmP7TYDJTTO6ASUEXjmhjR-qmiOacbuRoQN23QGDFfdLvkKyrBmK66ekIb-U1Gkv_04Y4k4acoRSM4K9Fcg9YcqdWpGR4WuxXrK92yI95mG5dXyzfRVlh10sgs4lVNfVMGLUlzz64gci5ohGRpzZREq0VtS7735sO0n8A5r34B5nNtVWWiMVr5Cf3h6iSr0pw4k1jKTx3D7S4Wg02gGYCbnnADGQVMHAJde4EW-0FYbwq14vNQi5LmMEETO0pD2A7zhGy83Ws4dxMvq1TJMxsUBpg_20e-N4o1MgB3JpQFhF13LpbFN_6WH_kfWfWJ1EH7GRo9NKkZEcCPNHR0gpqah_A2Bxp2AXZoA__bx__aliexpress.ru%2fitem%2f1005008733439764.html&x5step=1"
+    },
+    {
+      "checked_at": "2026-12-29T03:32:38Z",
+      "price": null,
+      "currency": "RUB",
+      "status": "error",
+      "message": "aliexpress-browser",
+      "title": "Пройдите проверку",
+      "resolved_url": "https://aliexpress.ru//item/1005008733439764.html/_____tmd_____/punish?x5secdata=xfFyfpATxw4qQcR_oZ1Va7xK1ElqxUfonN6Zf2qpY3jndHq8rAZxhIOKwIs2h2K62bBPyzAuekj4HTeOD_WgZYSpy3dyOt5x479hBMbQO1UO4abJZ8g-_BM1Zf9im0Xdn7LBCJlVdi1vTcmPeEFeuWGEnSh2SLwP3kQ3lNDVml0ihW3bax58svoccRfiaBFGgWLHPQfb0nNdAmqqV-8PGfMEKCCAEY9UfTs5hno6guJR7ujZIp6W9yMiSLIJVuEm1MVkbDlXwlMrS0UKq-6GeAyNWVKrMHuO10ku8ABL48icsqewJa3K6R68xjfxL1TtgpZPZcx49RZPDT93yF41auya546kgc8Y2eC96p-Or0JUfmEaoW9-7HjiE4XM_xKT6wQItbzcq7RLHYxMIpkLqfVbBolV8KSJCJVi2a7mibL3vLyjRnu7vKNILot1vwQ9f_y22cJGvzn_M-y-i_OO2sdjga2wMS9tQTfL7RgR9gaUm_OMVmTQ4u12TyLHmatNAX8k9IiOmQ4QlH0Ft1gFbwxIJNqHFBRxCk4uP6rSRE2DFlG1JefhZEwyGhHU0A3PO4y2HXrycjAIDs8gcnlS0vc6-rYO0QLaSdyY7h_Ha_Rh2BTTljcaHFczM1sq5dHj64nMbJ-Ei-aqQgtMmUFMi1cOnw69Zu6wUuJ3Xx8g5fkxQ7X6MiNo8wEmH_-K7zyYqbqdwQuXfPq7x3eTstGp1byGVePSuixtrfIfuA8kTlanyXQ5RHomh9ygY41RnfFM2ddrHgVLul-9sfECunHz2qUA__bx__aliexpress.ru%2fitem%2f1005008733439764.html&x5step=1"
     }
   ]
 }
